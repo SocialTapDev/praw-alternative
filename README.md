@@ -6,7 +6,7 @@ Get an API key at [socialtap.dev/signup/](https://socialtap.dev/signup/?ref=gh-p
 
 ## Python: replacing PRAW
 
-PRAW needs a Reddit client ID and secret, and since November 2025 Reddit gives those out only after it approves your request. Here is Reddit data in Python without one.
+PRAW needs a Reddit client ID and secret. Reddit stopped accepting new requests for them on October 31, 2026, and closes public API access in March 2027. Here is Reddit data in Python without one.
 
 The guide: [No Reddit API Key? Read Reddit From Python Without PRAW](https://socialtap.dev/guides/praw-alternative/?ref=gh-praw-alternative)
 
@@ -19,7 +19,7 @@ python reddit_subreddit_posts.py
 
 ## Node.js: replacing snoowrap
 
-snoowrap was archived in March 2024, and since November 2025 a new Reddit API key needs Reddit's approval. Here is Reddit data in Node.js from one request, with no Reddit app.
+snoowrap was archived in March 2024, and Reddit stopped accepting requests for new API keys on October 31, 2026. Here is Reddit data in Node.js from one request, with no Reddit app.
 
 The guide: [snoowrap Alternative: Read Reddit From Node.js in 2026](https://socialtap.dev/guides/snoowrap-alternative/?ref=gh-praw-alternative)
 
